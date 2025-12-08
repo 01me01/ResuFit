@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pdfplumber
+PyMuPDF   # pip name: pymupdf
+pytesseract
+Pillow
+python-dotenv
+sentence-transformers
