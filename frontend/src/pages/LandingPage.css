@@ -1,0 +1,197 @@
+/* LANDING PAGE */
+.landing {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ===========================
+   HERO SECTION (Blue + Wave)
+   =========================== */
+.hero-section {
+  background: linear-gradient(135deg, #1d4ed8, #2563eb);
+  padding: 90px 60px 120px 60px; /* more height */
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* vertical centering */
+  position: relative;
+  color: white;
+  gap: 10px; /* reduced space by ~10% */
+}
+
+/* WAVE BOTTOM SHAPE */
+.hero-section::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  background: url("data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiB3aWR0aD0iMTYwMCIgaGVpZ2h0PSIxMDAlIiB2aWV3Qm94PSIwIDAgMTYwMCAxMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTAsNzAgQzQwMCw0MCA4MDAsMTAwIDEyMDAsODAgQzE2MDAsNjAgMTYwMCwzMCAxNjAwLDEwIEwxNjAwLDEwMEgwWiI+PC9wYXRoPjwvc3ZnPg==");
+  background-size: cover;
+}
+
+/* HERO TEXT AREA */
+.hero-left {
+  width: 48%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 40px;
+}
+
+.hero-left h1 {
+  font-size: 52px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.hero-left p {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+/* UPLOAD CARD INSIDE HERO */
+.hero-upload-card {
+  width: 25%;
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  color: #1e293b;
+  margin-right: 40px;
+}
+
+/* FILE INPUT BUTTONS */
+.file-label input { display: none; }
+
+.file-label {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.file-btn {
+  display: inline-block;
+  background: #2563eb;
+  padding: 12px 18px;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.file-btn.small {
+  background: #475569;
+}
+
+.file-name {
+  display: block;
+  font-size: 14px;
+  margin-top: 6px;
+  color: #374151;
+}
+
+/* TEXTAREA */
+.hero-upload-card textarea {
+  width: 90%;
+  min-height: 100px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  margin-top: 10px;
+}
+
+/* Submit Button */
+.hero-submit-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  background: #1d4ed8;
+  color: white;
+  font-size: 18px;
+  border-radius: 12px;
+  margin-top: 16px;
+  cursor: pointer;
+}
+.hero-submit-btn:hover {
+  background: #1e40af;
+}
+
+/* ===========================
+   SECTION 2: Why ATS Matters
+   =========================== */
+.info-section {
+  padding: 110px 60px;
+  background: #ffffff; /* light grey */
+  text-align: center;
+}
+
+.info-section h2 {
+  font-size: 34px;
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.info-subtext {
+  width: 60%;
+  margin: 0 auto 40px;
+  color: #475569;
+  font-size: 18px;
+}
+
+.info-grid {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+}
+
+.info-card {
+  width: 28%;
+  background: white;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+/* ===========================
+   SECTION 3: How It Works
+   =========================== */
+.how-section {
+  padding: 110px 60px;
+  background: #f1f5f9;
+  text-align: center;
+}
+
+.how-section h2 {
+  font-size: 34px;
+}
+
+.how-grid {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.how-step {
+  width: 28%;
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0px 5px 18px rgba(0,0,0,0.05);
+}
+
+.how-number {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #2563eb;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+}

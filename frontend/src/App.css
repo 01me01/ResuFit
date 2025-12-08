@@ -1,0 +1,60 @@
+/* GLOBAL STYLES */
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f8fafc;
+}
+
+/* NAVBAR */
+.navbar {
+  /* width: 100%; */
+  padding: 18px 40px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.nav-right {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-item {
+  cursor: pointer;
+  color: #374151;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.nav-item:hover {
+  color: #2563eb;
+}
+
+/* SHARED CARD STYLE */
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+.nav-logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+}
